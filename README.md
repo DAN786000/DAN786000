@@ -1,12 +1,12 @@
 # 💫 Hi 👋, I'm MOHAMMAD DANISH
-**A passionate Cybersecurity Engineer || DevOps Engineer || Kafka Admin from India**
+**A passionate Cybersecurity Engineer ||
 
 Email Me 👉 ✉️ **danishjmohammad@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
-- 🔭 I’m currently working on:MySQL
+- 🔭 I’m currently working on:College Major Project
 - 🌱 I’m currently learning:Information Technology
 - 👯 I’m looking to collaborate on:** Enter your project name and info
-- 🤔 I’m looking for help with:Your project here
+- 🤔 I’m looking for help with:Voice Based Greivance Management System
 - 💬 Ask me about:Tech Support
 - 📫 How to reach me:danishjmohammad@gmail.com
 - 😄 Pronouns:M.DAN
